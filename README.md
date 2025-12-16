@@ -23,6 +23,7 @@
 - [Screenshots](#screenshots)
 - [Installation](#installation)
 - [Documentation](#documentation)
+- [Troubleshooting](#troubleshooting)
 - [Building](#building)
 - [Contributing](#contributing)
 - [License and Credits](#license-and-credits)
@@ -57,6 +58,10 @@ The easiest way to install Image Occlusion Enhanced is through [AnkiWeb](https:/
 ### Documentation
 
 The installation and use of this add-on is detailed in the [Wiki](https://github.com/Glutanimate/image-occlusion-enhanced/wiki) and a [series of video tutorials on YouTube](https://www.youtube.com/playlist?list=PL3MozITKTz5YFHDGB19ypxcYfJ1ITk_6o). More information may also be found in the [AnkiWeb description](docs/description.md).
+
+### Troubleshooting
+
+For common setup pitfalls and quick fixes (e.g. Qt/PyQt version mismatches on newer Anki builds), see the [troubleshooting guide](docs/troubleshooting.md).
 
 ### Building
 
